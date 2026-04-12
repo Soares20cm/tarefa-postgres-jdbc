@@ -28,22 +28,22 @@ public class DatabaseTask {
 
             stmt.executeUpdate(
                     "INSERT INTO produto (nome, preco, quantidade) " +
-                            "VALUES ('Teclado Mecanico', 250.00, 15)"
+                            "VALUES ('Notebook', 3500.00, 10)"
             );
             System.out.println("Produto inserido.");
 
             printProdutos(stmt, "Depois do INSERT");
 
             stmt.executeUpdate(
-                    "UPDATE produto SET preco = 220.00 " +
-                            "WHERE nome = 'Teclado Mecanico'"
+                    "UPDATE produto SET preco = 3200.00 " +
+                            "WHERE nome = 'Notebook'"
             );
             System.out.println("Preco atualizado.");
 
             printProdutos(stmt, "Depois do UPDATE");
 
             stmt.executeUpdate(
-                    "DELETE FROM produto WHERE nome = 'Teclado Mecanico'"
+                    "DELETE FROM produto WHERE nome = 'Notebook'"
             );
             System.out.println("Linha deletada.");
 
